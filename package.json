@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "duoduo-mall",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "set SASS_SILENCE_DEPRECATIONS=legacy-js-api && vite",
+    "build": "set SASS_SILENCE_DEPRECATIONS=legacy-js-api && vite build",
+    "preview": "set SASS_SILENCE_DEPRECATIONS=legacy-js-api && vite preview"
+  },
+  "dependencies": {
+    "better-scroll": "2.3.0",
+    "js-md5": "^0.7.3",
+    "pinia": "^2.0.28",
+    "vant": "^4.0.9",
+    "vue": "^3.2.45",
+    "vue-router": "^4.1.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "postcss-px-to-viewport-8-plugin": "^1.2.5",
+    "sass": "^1.77.0",
+    "unplugin-vue-components": "^0.23.0",
+    "vite": "^5.2.0"
+  }
+}
